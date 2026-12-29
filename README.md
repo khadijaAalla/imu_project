@@ -1,7 +1,7 @@
 # imu_project
 # Driver Linux pour un capteur IMU simulé (SPI + IIO)
 
-Auteur : Khadija Aalla ; khaoula sidi; bahija loukil
+realise  par :Khadija Aalla ; khaoula sidi; bahija loukil
 
 ## Description
 - `sim/` : contrôleur SPI virtuel, capteur IMU simulé et interruption Data Ready
