@@ -9,7 +9,7 @@ Auteur : Khadija Aalla ; khaoula sidi; bahija loukil
 
 Aucun matériel réel n'est nécessaire : les mesures sont simulées.
 
-Testé sur Ubuntu 26.04, noyau : À_COMPLÉTER
+Testé sur Ubuntu 26.04, noyau : 7.0.0-56-generic
 
 ## Compilation
 ```bash
