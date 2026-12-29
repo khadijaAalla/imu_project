@@ -68,7 +68,3 @@ cd ~
 sudo rmmod imu_driver
 sudo rmmod imu_sim
 ```
-
-## Travail restant
-- Buffer IIO (flux continu avec `iio_readdev`)
-- Device Tree
